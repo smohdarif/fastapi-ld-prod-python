@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.venv*/
+.env
+.env.*
+*.env
+pytest.cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+.hypothesis/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# FastAPI / ASGI
+*.log
+
+# macOS
+*.DS_Store
